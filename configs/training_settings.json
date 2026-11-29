@@ -1,0 +1,22 @@
+{
+  "max_epochs": 150,
+  "early_stopping_patience": 15,
+  "restore_best_weights": true,
+  "early_stop_fraction": 0.15,
+  "scheduler": {
+    "name": "ReduceLROnPlateau",
+    "mode": "min",
+    "factor": 0.5,
+    "patience": 5,
+    "min_lr": 1e-05
+  },
+  "monitor": "early_stop_bce_loss",
+  "selection_metric": "average_precision",
+  "threshold": 0.5,
+  "sgd_momentum": 0.9,
+  "outer_folds": 3,
+  "inner_folds": 3,
+  "categorical": "OneHotEncoder(handle_unknown='ignore'), unknown ayri kategori",
+  "numeric_imputer": "median",
+  "pdays_rule": "pdays=999 -> NaN + pdays_999 gostergesi"
+}

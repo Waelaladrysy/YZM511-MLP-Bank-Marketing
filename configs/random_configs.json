@@ -1,0 +1,88 @@
+{
+  "R1": {
+    "optimizer": "SGD",
+    "scheduler": true,
+    "activation": "tanh",
+    "batch_size": 32,
+    "clipping": true,
+    "dropout": 0.2,
+    "hidden": [
+      32
+    ],
+    "lr": 0.0410081,
+    "scaler": "minmax",
+    "weight_decay": 1e-05
+  },
+  "R2": {
+    "optimizer": "SGD",
+    "scheduler": true,
+    "activation": "relu",
+    "batch_size": 128,
+    "clipping": false,
+    "dropout": 0.0,
+    "hidden": [
+      32
+    ],
+    "lr": 0.00806688,
+    "scaler": "robust",
+    "weight_decay": 0.0001
+  },
+  "R3": {
+    "optimizer": "Adam",
+    "scheduler": true,
+    "activation": "tanh",
+    "batch_size": 32,
+    "clipping": false,
+    "dropout": 0.2,
+    "hidden": [
+      16
+    ],
+    "lr": 0.0064495,
+    "scaler": "standard",
+    "weight_decay": 1e-05
+  },
+  "R4": {
+    "optimizer": "Adam",
+    "scheduler": true,
+    "activation": "tanh",
+    "batch_size": 128,
+    "clipping": false,
+    "dropout": 0.0,
+    "hidden": [
+      64
+    ],
+    "lr": 0.00508292,
+    "scaler": "standard",
+    "weight_decay": 0.001
+  },
+  "R5": {
+    "optimizer": "AdamW",
+    "scheduler": true,
+    "activation": "relu",
+    "batch_size": 128,
+    "clipping": false,
+    "dropout": 0.0,
+    "hidden": [
+      128,
+      64
+    ],
+    "lr": 0.000864678,
+    "scaler": "standard",
+    "weight_decay": 0.0
+  },
+  "R6": {
+    "optimizer": "AdamW",
+    "scheduler": true,
+    "activation": "relu",
+    "batch_size": 128,
+    "clipping": true,
+    "dropout": 0.2,
+    "hidden": [
+      128,
+      64
+    ],
+    "lr": 0.000222161,
+    "scaler": "robust",
+    "weight_decay": 0.0
+  }
+}
