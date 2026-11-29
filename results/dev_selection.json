@@ -1,0 +1,25 @@
+{
+  "best_manual": "M2",
+  "best_random": "R2",
+  "best_manual_AP": 0.41951054066155197,
+  "best_random_AP": 0.4175555307607044,
+  "best_manual_n_params": 2049,
+  "best_random_n_params": 2049,
+  "final_method": "manual",
+  "final_config_name": "M2",
+  "final_config": {
+    "optimizer": "Adam",
+    "hidden": [
+      32
+    ],
+    "activation": "relu",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "dropout": 0.0,
+    "scaler": "standard",
+    "clipping": false,
+    "scheduler": true
+  },
+  "rule": "dev inner CV mean AP en yuksek; esitlikte daha az parametre; basarisiz egitimi olan aday disarida"
+}
