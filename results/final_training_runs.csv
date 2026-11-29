@@ -1,0 +1,6 @@
+model,init_seed,data_seed,primary,best_epoch,stopped_epoch,stop_reason,best_es_loss,train_time_s,n_params,failed,warning
+mlp_s1,14929,14929,True,31,46,early_stopping,0.2687123417854309,2.04,2049,False,
+mlp_s2,15029,14929,False,14,29,early_stopping,0.2691093385219574,1.62,2049,False,
+mlp_s3,15129,14929,False,14,29,early_stopping,0.26763999462127686,1.64,2049,False,
+logreg,,,,,,,,0.04,,,
+dummy,,,,,,,,0.0,,,

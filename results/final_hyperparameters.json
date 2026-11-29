@@ -1,0 +1,209 @@
+{
+  "selected_config_name": "M2",
+  "selection_rule": "dev inner CV mean AP en yuksek; esitlikte daha az parametre; basarisiz egitimi olan aday disarida",
+  "dev_inner_cv_AP": 0.41951054066155197,
+  "architecture": {
+    "n_inputs": 62,
+    "hidden": [
+      32
+    ],
+    "activation": "relu",
+    "dropout": 0.0,
+    "output": "1 logit + sigmoid",
+    "n_params": 2049
+  },
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "scheduler": {
+      "name": "ReduceLROnPlateau",
+      "mode": "min",
+      "factor": 0.5,
+      "patience": 5,
+      "min_lr": 1e-05
+    }
+  },
+  "loss": "BCEWithLogitsLoss",
+  "training": {
+    "max_epochs": 150,
+    "early_stopping_patience": 15,
+    "restore_best_weights": true,
+    "early_stop_fraction": 0.15,
+    "n_fit": 2788,
+    "n_early_stop": 492
+  },
+  "preprocessing": {
+    "scaler": "standard",
+    "imputer": "median",
+    "clipping": false,
+    "pdays_rule": "pdays=999 -> NaN + pdays_999 gostergesi",
+    "categorical": "OneHotEncoder(handle_unknown='ignore'), unknown ayri kategori",
+    "numeric_columns": [
+      "age",
+      "campaign",
+      "pdays",
+      "previous",
+      "emp.var.rate",
+      "cons.price.idx",
+      "cons.conf.idx",
+      "euribor3m",
+      "nr.employed"
+    ],
+    "categorical_columns": [
+      "job",
+      "marital",
+      "education",
+      "default",
+      "housing",
+      "loan",
+      "contact",
+      "month",
+      "day_of_week",
+      "poutcome"
+    ],
+    "imputer_median": {
+      "age": 38.0,
+      "campaign": 2.0,
+      "pdays": 4.0,
+      "previous": 0.0,
+      "emp.var.rate": 1.1,
+      "cons.price.idx": 93.749,
+      "cons.conf.idx": -41.8,
+      "euribor3m": 4.857,
+      "nr.employed": 5191.0
+    },
+    "scaler_mean": {
+      "age": 40.064562,
+      "campaign": 2.544476,
+      "pdays": 4.06528,
+      "previous": 0.193329,
+      "emp.var.rate": 0.079735,
+      "cons.price.idx": 93.578315,
+      "cons.conf.idx": -40.512374,
+      "euribor3m": 3.613962,
+      "nr.employed": 5166.1684
+    },
+    "scaler_scale": {
+      "age": 10.374487,
+      "campaign": 2.6212,
+      "pdays": 0.842325,
+      "previous": 0.560153,
+      "emp.var.rate": 1.567851,
+      "cons.price.idx": 0.579401,
+      "cons.conf.idx": 4.610963,
+      "euribor3m": 1.737842,
+      "nr.employed": 73.864268
+    },
+    "categories": {
+      "job": [
+        "admin.",
+        "blue-collar",
+        "entrepreneur",
+        "housemaid",
+        "management",
+        "retired",
+        "self-employed",
+        "services",
+        "student",
+        "technician",
+        "unemployed",
+        "unknown"
+      ],
+      "marital": [
+        "divorced",
+        "married",
+        "single",
+        "unknown"
+      ],
+      "education": [
+        "basic.4y",
+        "basic.6y",
+        "basic.9y",
+        "high.school",
+        "illiterate",
+        "professional.course",
+        "university.degree",
+        "unknown"
+      ],
+      "default": [
+        "no",
+        "unknown"
+      ],
+      "housing": [
+        "no",
+        "unknown",
+        "yes"
+      ],
+      "loan": [
+        "no",
+        "unknown",
+        "yes"
+      ],
+      "contact": [
+        "cellular",
+        "telephone"
+      ],
+      "month": [
+        "apr",
+        "aug",
+        "dec",
+        "jul",
+        "jun",
+        "mar",
+        "may",
+        "nov",
+        "oct",
+        "sep"
+      ],
+      "day_of_week": [
+        "fri",
+        "mon",
+        "thu",
+        "tue",
+        "wed"
+      ],
+      "poutcome": [
+        "failure",
+        "nonexistent",
+        "success"
+      ]
+    }
+  },
+  "seeds": {
+    "init_seeds": [
+      14929,
+      15029,
+      15129
+    ],
+    "primary_seed": 14929,
+    "data_seed": 14929,
+    "early_stop_split": 14933,
+    "base_seed": 14927
+  },
+  "best_epoch": {
+    "seed14929": 31,
+    "seed15029": 14,
+    "seed15129": 14
+  },
+  "threshold": 0.5,
+  "primary_model": "mlp_s1 (seed 14929)",
+  "reference_models": {
+    "logreg": "LogisticRegression(max_iter=2000), standard scaler",
+    "dummy": "DummyClassifier(strategy='prior')"
+  },
+  "code_version": {
+    "notebook": "03_final_test.ipynb",
+    "git_head_before_run": "8038c97"
+  },
+  "model_files": [
+    "dummy.joblib",
+    "logreg.joblib",
+    "mlp_M2_seed14929.pt",
+    "mlp_M2_seed15029.pt",
+    "mlp_M2_seed15129.pt",
+    "preprocessor_mlp.joblib",
+    "preprocessor_reference.joblib"
+  ]
+}
