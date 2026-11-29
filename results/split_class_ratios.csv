@@ -1,0 +1,4 @@
+split,n,n_pos(yes),n_neg(no),pos_orani_%
+development,3280,360,2920,10.98
+test,820,90,730,10.98
+toplam,4100,450,3650,10.98

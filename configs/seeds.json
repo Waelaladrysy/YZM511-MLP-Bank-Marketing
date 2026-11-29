@@ -1,0 +1,20 @@
+{
+  "student_last5": "12901",
+  "base_seed": 14927,
+  "python_random": 14927,
+  "numpy": 14928,
+  "torch": 14929,
+  "data_split": 14930,
+  "outer_cv": 14931,
+  "inner_cv": 14932,
+  "early_stop_split": 14933,
+  "random_search": 14934,
+  "bootstrap": 14935,
+  "stability_seeds": [
+    14929,
+    15029,
+    15129
+  ],
+  "primary_stability_seed": 14929,
+  "derivation_rule": "base_seed = int(last5) + 2026; alt seed'ler = base_seed + sabit ofset"
+}

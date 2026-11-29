@@ -1,0 +1,4 @@
+ozel_kod,sayi,yuzde_%
+pdays == 999 (önceden temas yok),3156,96.22
+previous == 0,2816,85.85
+poutcome == 'nonexistent',2816,85.85

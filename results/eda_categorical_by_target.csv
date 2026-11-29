@@ -1,0 +1,16 @@
+ozellik,kategori,count,yes_orani
+poutcome,failure,352,0.136
+poutcome,nonexistent,2816,0.085
+poutcome,success,112,0.643
+contact,cellular,2110,0.141
+contact,telephone,1170,0.053
+month,apr,173,0.173
+month,aug,514,0.093
+month,dec,18,0.556
+month,jul,566,0.085
+month,jun,416,0.137
+month,mar,37,0.595
+month,may,1099,0.065
+month,nov,348,0.095
+month,oct,56,0.357
+month,sep,53,0.396
