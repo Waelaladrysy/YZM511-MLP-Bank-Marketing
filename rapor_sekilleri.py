@@ -19,9 +19,9 @@ def arrow(ax, x1, y1, x2, y2):
 def flow_diagram(path="figures/flow_split_nested_cv.png"):
     fig, ax = plt.subplots(figsize=(10, 6.2))
     ax.set_xlim(0, 10); ax.set_ylim(0, 6.6); ax.axis("off")
-    box(ax, 3.2, 5.9, 3.6, 0.55, "bank-additional.csv (4119 satır)\nduration çıkarıldı, 19 tam kopya silindi -> 4100", bold=True)
+    box(ax, 2.6, 5.9, 4.8, 0.55, "bank-additional.csv (4119 satır)\nduration çıkarıldı, 19 tam kopya silindi -> 4100", bold=True)
     arrow(ax, 5, 5.9, 5, 5.55)
-    box(ax, 3.2, 5.0, 3.6, 0.5, "Stratified split (seed 14930)")
+    box(ax, 2.6, 5.0, 4.8, 0.5, "Stratified split (seed 14930)")
     arrow(ax, 4.2, 5.0, 2.2, 4.55); arrow(ax, 5.8, 5.0, 8.0, 4.55)
     box(ax, 0.3, 3.95, 3.8, 0.6, "Development %80\n3280 satır, 360 pozitif (%10.98)", fc="#EAF4EA", ec="#55A868", bold=True)
     box(ax, 6.6, 3.95, 3.1, 0.6, "Bağımsız test %20\n820 satır, 90 pozitif", fc="#F7E8E8", ec="#C44E52", bold=True)
