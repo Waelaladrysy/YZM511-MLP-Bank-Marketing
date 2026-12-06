@@ -2,6 +2,8 @@
 
 Bank Marketing verisinde (UCI, `bank-additional.csv`, 4119 gözlem) vadeli mevduat kabulünün PyTorch MLP ile tahmini. Fold içi ön işleme, 6 manuel (M1-M6) ve 6 random search (R1-R6) konfigürasyonu, 3x3 nested CV, Logistic Regression ve Dummy referansları, kilitli bağımsız test.
 
+Rapor: `YZM511_Rapor.pdf`
+
 Veri: Moro, S., Rita, P., Cortez, P. (2014). Bank Marketing. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306
 
 Ham veri repoda yok. `01_eda.ipynb` dosyayı UCI'dan indirip `data/bank-additional.csv` olarak kaydediyor; 02 ve 03 bu dosyayı kullanıyor.
